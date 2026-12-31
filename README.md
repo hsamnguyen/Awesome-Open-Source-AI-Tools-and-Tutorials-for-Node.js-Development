@@ -101,6 +101,7 @@ Tutorials for libraries like LangChain.js, integrated into Node.js apps. Updated
 | Server-side Inference in Node.js with Transformers.js | Sentiment analysis API with model caching. | [huggingface.co/docs/transformers.js/en/tutorials/node](https://huggingface.co/docs/transformers.js/en/tutorials/node) |
 | Build an AI RAG Application with LangChain & Next.js | Vector stores, retrieval chains in Next.js. | [youtube.com/watch?v=YLagvzoWCL0](https://www.youtube.com/watch?v=YLagvzoWCL0) |
 | Generative AI for Node.js: OpenAI, LangChain - TypeScript | LLM apps with Pinecone DB. | [udemy.com/course/ai-nodejs-openai-chatgpt-langchain-typescript/](https://www.udemy.com/course/ai-nodejs-openai-chatgpt-langchain-typescript/) |
+| OpenTelemetry GenAI span processing in Node.js | Shows how to sample GenAI spans from a Node.js application and inspect the persisted measurements. | [GitHub](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel-node) |
 
 Overview: [unite.ai/best-javascript-frameworks-for-building-ai-systems/](https://www.unite.ai/best-javascript-frameworks-for-building-ai-systems/).
 
