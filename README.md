@@ -87,6 +87,7 @@ Practical, advanced guides for AI workflows in n8n. Updated with July 2025 conte
 | N8N FULL COURSE 6 HOURS (Build & Sell AI Automations + Agents) | Comprehensive course on building and monetizing AI agents. | [youtube.com/watch?v=2GZ2SNXWK-c](https://www.youtube.com/watch?v=2GZ2SNXWK-c) |
 | How to Build AI Workflows in n8n: 4 Tutorials | ETL, lead gen, DevOps, classification workflows with AI APIs and custom JS. | [hostinger.com/tutorials/how-to-build-ai-workflows-in-n8n](https://www.hostinger.com/tutorials/how-to-build-ai-workflows-in-n8n) |
 | How to Build AI Agents with n8n in 2025! (Full Course) | Multi-agent systems, vector DBs, local LLMs. | [youtube.com/watch?v=geR9PeCuHK4](https://www.youtube.com/watch?v=geR9PeCuHK4) |
+| Checking agent booking confirmations | Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay. | [GitHub](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations) |
 
 More in n8n docs: [docs.n8n.io/advanced-ai/intro-tutorial/](https://docs.n8n.io/advanced-ai/intro-tutorial/).
 
